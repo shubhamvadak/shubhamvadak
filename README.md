@@ -2,17 +2,6 @@
 <h1 align="center">Hi 👋, I'm Shubham Vadak</h1>
 <h3 align="center">Full Stack Web Developer | Java & React Developer</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shubhamvadak&label=Profile%20Views&color=ff1744&style=flat" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/shubhamvadak?label=Followers&style=flat&color=blue" alt="Followers" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=shubhamvadak&theme=radical&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
-  </a>
-</p>
-
 ---
 
 <h2 align="center">🚀 Executive Overview</h2>
@@ -139,22 +128,6 @@
 
 ---
 
-<h2 align="center">📊 GitHub Analytics</h2>
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=shubhamvadak&show_icons=true&theme=radical&hide_border=true&count_private=true" />
-</p>
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamvadak&layout=compact&theme=radical&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=shubhamvadak&theme=radical&hide_border=true" />
-</p>
-
----
-
 <h2 align="center">🐍 Contribution Activity</h2>
 
 <p align="center">
@@ -168,3 +141,4 @@
 <p align="center">
   ⭐ Thanks for visiting my GitHub profile! ⭐
 </p>
+
