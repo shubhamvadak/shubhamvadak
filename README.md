@@ -2,8 +2,8 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Shubham Vadak
 ======================================================================================================================================
 
-Full Stack Web Developer
-------------------------
+Full Stack Web Developer | Java and React Developer
+---------------------------------------------------
 
 * 🌍  I'm based in Pune, Maharashtra, India
 * 🖥️  See my portfolio at [My--Portfolio](http://https://shubhamvadak.github.io/My--Portfolio/)
