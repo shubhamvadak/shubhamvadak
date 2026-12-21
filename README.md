@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  📍 Sangamner, Maharashtra, India
+  📍 Pune, Maharashtra, India
 </p>
 
 ---
